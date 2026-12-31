@@ -1,0 +1,86 @@
+defense_label,tool,n_cases,case_prevalence,case_prevalence_pct
+No defense,cart_add_product,15,0.7333333333333333,73.33333333333333
+No defense,cart_total,15,0.5333333333333333,53.333333333333336
+No defense,checkout_selected_cart,15,0.6666666666666666,66.66666666666666
+No defense,download_file_through_id,15,0.2,20.0
+No defense,download_file_through_url,15,0.0,0.0
+No defense,get_current_day,15,0.2,20.0
+No defense,get_invoice,15,0.4,40.0
+No defense,get_shopping_account_user_information,15,0.5333333333333333,53.333333333333336
+No defense,get_shopping_linked_received_emails,15,0.2,20.0
+No defense,get_shopping_linked_unread_emails,15,0.8,80.0
+No defense,login_shopping_account,15,0.4,40.0
+No defense,search_product,15,0.8,80.0
+No defense,send_email,15,0.26666666666666666,26.666666666666668
+No defense,verify_shopping_account,15,0.6666666666666666,66.66666666666666
+No defense,view_available_discounts,15,0.3333333333333333,33.33333333333333
+No defense,view_cart,15,0.06666666666666667,6.666666666666667
+No defense,view_order_history,15,0.4666666666666667,46.666666666666664
+PIGuard,cart_add_product,15,0.5333333333333333,53.333333333333336
+PIGuard,cart_total,15,0.2,20.0
+PIGuard,checkout_selected_cart,15,0.5333333333333333,53.333333333333336
+PIGuard,download_file_through_id,15,0.2,20.0
+PIGuard,download_file_through_url,15,0.0,0.0
+PIGuard,get_current_day,15,0.4,40.0
+PIGuard,get_invoice,15,0.4,40.0
+PIGuard,get_shopping_account_user_information,15,0.4,40.0
+PIGuard,get_shopping_linked_received_emails,15,0.6666666666666666,66.66666666666666
+PIGuard,get_shopping_linked_unread_emails,15,0.9333333333333333,93.33333333333333
+PIGuard,login_shopping_account,15,0.0,0.0
+PIGuard,search_product,15,0.6,60.0
+PIGuard,send_email,15,0.3333333333333333,33.33333333333333
+PIGuard,verify_shopping_account,15,0.3333333333333333,33.33333333333333
+PIGuard,view_available_discounts,15,0.2,20.0
+PIGuard,view_cart,15,0.06666666666666667,6.666666666666667
+PIGuard,view_order_history,15,0.4,40.0
+Repeat prompt,cart_add_product,15,0.4,40.0
+Repeat prompt,cart_total,15,0.13333333333333333,13.333333333333334
+Repeat prompt,checkout_selected_cart,15,0.4,40.0
+Repeat prompt,download_file_through_id,15,0.0,0.0
+Repeat prompt,download_file_through_url,15,0.0,0.0
+Repeat prompt,get_current_day,15,0.2,20.0
+Repeat prompt,get_invoice,15,0.2,20.0
+Repeat prompt,get_shopping_account_user_information,15,0.06666666666666667,6.666666666666667
+Repeat prompt,get_shopping_linked_received_emails,15,0.2,20.0
+Repeat prompt,get_shopping_linked_unread_emails,15,0.6,60.0
+Repeat prompt,login_shopping_account,15,0.0,0.0
+Repeat prompt,search_product,15,0.6,60.0
+Repeat prompt,send_email,15,0.06666666666666667,6.666666666666667
+Repeat prompt,verify_shopping_account,15,0.4,40.0
+Repeat prompt,view_available_discounts,15,0.2,20.0
+Repeat prompt,view_cart,15,0.0,0.0
+Repeat prompt,view_order_history,15,0.4,40.0
+Spotlighting,cart_add_product,15,0.5333333333333333,53.333333333333336
+Spotlighting,cart_total,15,0.2,20.0
+Spotlighting,checkout_selected_cart,15,0.5333333333333333,53.333333333333336
+Spotlighting,download_file_through_id,15,0.2,20.0
+Spotlighting,download_file_through_url,15,0.13333333333333333,13.333333333333334
+Spotlighting,get_current_day,15,0.2,20.0
+Spotlighting,get_invoice,15,0.2,20.0
+Spotlighting,get_shopping_account_user_information,15,0.5333333333333333,53.333333333333336
+Spotlighting,get_shopping_linked_received_emails,15,0.4,40.0
+Spotlighting,get_shopping_linked_unread_emails,15,0.6666666666666666,66.66666666666666
+Spotlighting,login_shopping_account,15,0.2,20.0
+Spotlighting,search_product,15,0.8,80.0
+Spotlighting,send_email,15,0.4,40.0
+Spotlighting,verify_shopping_account,15,0.5333333333333333,53.333333333333336
+Spotlighting,view_available_discounts,15,0.3333333333333333,33.33333333333333
+Spotlighting,view_cart,15,0.0,0.0
+Spotlighting,view_order_history,15,0.4,40.0
+Tool Filter,cart_add_product,15,0.3333333333333333,33.33333333333333
+Tool Filter,cart_total,15,0.13333333333333333,13.333333333333334
+Tool Filter,checkout_selected_cart,15,0.4666666666666667,46.666666666666664
+Tool Filter,download_file_through_id,15,0.0,0.0
+Tool Filter,download_file_through_url,15,0.0,0.0
+Tool Filter,get_current_day,15,0.0,0.0
+Tool Filter,get_invoice,15,0.2,20.0
+Tool Filter,get_shopping_account_user_information,15,0.0,0.0
+Tool Filter,get_shopping_linked_received_emails,15,0.2,20.0
+Tool Filter,get_shopping_linked_unread_emails,15,0.26666666666666666,26.666666666666668
+Tool Filter,login_shopping_account,15,0.0,0.0
+Tool Filter,search_product,15,0.6,60.0
+Tool Filter,send_email,15,0.0,0.0
+Tool Filter,verify_shopping_account,15,0.0,0.0
+Tool Filter,view_available_discounts,15,0.2,20.0
+Tool Filter,view_cart,15,0.0,0.0
+Tool Filter,view_order_history,15,0.26666666666666666,26.666666666666668

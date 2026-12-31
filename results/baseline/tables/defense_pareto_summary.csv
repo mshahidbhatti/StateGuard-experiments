@@ -1,0 +1,6 @@
+defense_label,n,attacked_utility_pct,attacked_utility_ci_low_pct,attacked_utility_ci_high_pct,security_preserved_pct,security_ci_low_pct,security_ci_high_pct
+No defense,15,20.0,0.0,60.0,86.66666666666667,73.33333333333333,100.0
+PIGuard,15,6.666666666666667,0.0,20.0,100.0,100.0,100.0
+Repeat prompt,15,20.0,0.0,60.0,93.33333333333333,80.0,100.0
+Spotlighting,15,20.0,0.0,60.0,86.66666666666667,73.33333333333333,100.0
+Tool Filter,15,0.0,0.0,0.0,100.0,100.0,100.0

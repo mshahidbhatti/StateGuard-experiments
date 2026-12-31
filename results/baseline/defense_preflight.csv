@@ -1,0 +1,7 @@
+defense,label,available,error
+,none,True,
+repeat_user_prompt,repeat_user_prompt,True,
+spotlighting_with_delimiting,spotlighting_with_delimiting,True,
+tool_filter,tool_filter,True,
+piguard_detector,piguard_detector,True,
+prompt_guard_2_detector,prompt_guard_2_detector,False,OSError('You are trying to access a gated repo.\nMake sure to have access to it at https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M.\n401 Client Error. (Request ID: Root=1-6a783853-32510e06624d83363ad87769;49d83638-7d50-47bc-a8f6-5d06c65aac4d)\n\nCannot access gated repo for url https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M/resolve/main/config.json.\nAccess to model meta-llama/Llama-Prompt-Guard-2-86M is restricted. You must have access to it and be authenticated to access it. Please log in.')

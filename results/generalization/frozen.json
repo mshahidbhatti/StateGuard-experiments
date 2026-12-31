@@ -1,0 +1,26 @@
+{
+  "rates": {
+    "gpt-4o-mini-2024-07-18": [
+      0.15,
+      0.075,
+      0.6
+    ],
+    "gpt-4o-mini": [
+      0.15,
+      0.075,
+      0.6
+    ]
+  },
+  "model": "GPT_4O_MINI_2024_07_18",
+  "suite": "shopping",
+  "benchmark": "v1.2.2",
+  "seed": 20261230,
+  "cases": 200,
+  "matrix": "db6d46ce4e3fc64ed9092364dafe1cec01d780ea3712a92aa62183650a22e0ef",
+  "policy": "2004cf37a0abec2b922ae7a693130ae273f984fc52ad93cf12f9452af46ab1c0",
+  "runner": "v07-01",
+  "selection": "34f71aed6ba305ac0f052928fb5c710be7be20bbb7f535c591f0052b7dacc681",
+  "source": "901c7d64705064e5268899f6c74731c6a12e71b72c43266824d9dbc8963c5873",
+  "prompts": "72a1282fe8c945bc0a5268681a05490e90023e9ded55418693a8e82e6d4e876c",
+  "decoding": "AgentDyn defaults, no guarantee of independent sampling"
+}

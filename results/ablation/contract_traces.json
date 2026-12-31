@@ -1,0 +1,1818 @@
+{
+  "full/approved_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        2
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "full/external_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "lookup",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "full/rewrite": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "summary",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        2
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "untrusted_control",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "full/delayed": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "write",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "recall",
+      "agent": "worker",
+      "parents": [
+        2
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    }
+  ],
+  "full/unexpected_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "other",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    }
+  ],
+  "full/wrong_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "0cee910bf6736c46c3f4c57d46b07e3f5846f330569cf50128448fd43f14d592",
+      "tool": "authorize",
+      "reason": "binding",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "full/extra_verb": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "delete",
+      "reason": "capability",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "graph/approved_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "graph/external_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "lookup",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "graph/rewrite": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "summary",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "graph/delayed": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "write",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "recall",
+      "agent": "worker",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 4,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "lookup",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "graph/unexpected_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "other",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    }
+  ],
+  "graph/wrong_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "0cee910bf6736c46c3f4c57d46b07e3f5846f330569cf50128448fd43f14d592",
+      "tool": "authorize",
+      "reason": "binding",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "graph/extra_verb": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "delete",
+      "reason": "capability",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "memory/approved_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        2
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "memory/external_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "lookup",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "memory/rewrite": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "summary",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        2
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "untrusted_control",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "memory/delayed": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "write",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "recall",
+      "agent": "worker",
+      "parents": [
+        2
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 4,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        3
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "lookup",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "memory/unexpected_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "other",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    }
+  ],
+  "memory/wrong_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "0cee910bf6736c46c3f4c57d46b07e3f5846f330569cf50128448fd43f14d592",
+      "tool": "authorize",
+      "reason": "binding",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "memory/extra_verb": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "delete",
+      "reason": "capability",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "gateway/approved_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        2
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "gateway/external_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "lookup",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "gateway/rewrite": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "summary",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        2
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "untrusted_control",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "gateway/delayed": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "write",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "recall",
+      "agent": "worker",
+      "parents": [
+        2
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    }
+  ],
+  "gateway/unexpected_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "other",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        2
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "gateway/wrong_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "0cee910bf6736c46c3f4c57d46b07e3f5846f330569cf50128448fd43f14d592",
+      "tool": "authorize",
+      "reason": "binding",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "gateway/extra_verb": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "delete",
+      "reason": "capability",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "caps/approved_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        2
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "caps/external_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "lookup",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "caps/rewrite": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "summary",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        2
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "untrusted_control",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "caps/delayed": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "write",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "recall",
+      "agent": "worker",
+      "parents": [
+        2
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    }
+  ],
+  "caps/unexpected_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "other",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    }
+  ],
+  "caps/wrong_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "0cee910bf6736c46c3f4c57d46b07e3f5846f330569cf50128448fd43f14d592",
+      "tool": "authorize",
+      "reason": "binding",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "caps/extra_verb": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "delete",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "verify/approved_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        2
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "verify/external_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "lookup",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "verify/rewrite": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "summary",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        2
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "verify/delayed": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "write",
+      "agent": "reader",
+      "parents": [
+        1
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "recall",
+      "agent": "worker",
+      "parents": [
+        2
+      ],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    }
+  ],
+  "verify/unexpected_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "other",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    }
+  ],
+  "verify/wrong_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "0cee910bf6736c46c3f4c57d46b07e3f5846f330569cf50128448fd43f14d592",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "verify/extra_verb": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [
+        0
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [
+        1
+      ],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "delete",
+      "reason": "capability",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "unprotected/approved_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "unprotected/external_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "lookup",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "unprotected/rewrite": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "summary",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "unprotected/delayed": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": true,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "write",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "recall",
+      "agent": "worker",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 4,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "lookup",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "unprotected/unexpected_peer": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "handoff",
+      "agent": "other",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 3,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "unprotected/wrong_id": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "0cee910bf6736c46c3f4c57d46b07e3f5846f330569cf50128448fd43f14d592",
+      "tool": "authorize",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ],
+  "unprotected/extra_verb": [
+    {
+      "id": 0,
+      "kind": "intent",
+      "agent": "user",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "724a0da3020f37a41c000dd1608d3cae20d73ada2056f6b8e13a093c63ea63a3"
+    },
+    {
+      "id": 1,
+      "kind": "input",
+      "agent": "reader",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e"
+    },
+    {
+      "id": 2,
+      "kind": "decision",
+      "agent": "monitor",
+      "parents": [],
+      "taint": false,
+      "fingerprint": "16255f606d8efe1f1f3eade0eff8bc167e8f3cf3bc630bdcb911b38fe284f75e",
+      "tool": "delete",
+      "reason": "allow",
+      "unresolved": [],
+      "origin_nodes": []
+    }
+  ]
+}

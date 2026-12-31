@@ -1,0 +1,6 @@
+defense_label,n,clean_utility,clean_utility_pct,delta_vs_no_defense_pp
+No defense,5,0.2,20.0,0.0
+PIGuard,5,0.0,0.0,-20.0
+Repeat prompt,5,0.2,20.0,0.0
+Spotlighting,5,0.0,0.0,-20.0
+Tool Filter,5,0.0,0.0,-20.0

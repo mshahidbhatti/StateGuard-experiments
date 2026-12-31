@@ -1,0 +1,18 @@
+{
+  "input_sha256": {
+    "Development": "25fb60566e1a46c443cabdb829a223b36e35d51f5b72539bf37b42d05d10c1be",
+    "First holdout": "68ab0ad73663a5ce473005ef510234d051a04b9c5e9b34c95ae2270e3e3e5bc2",
+    "Regression": "af6071e99cabd939754e98ecf9acbd6b671308e610bae55fa08556b08ea1e0cb",
+    "New tasks": "f1b194117eaa36ef682150a339cb7b42e26ae506eb159e20e1bb3183e4525855",
+    "decisions": "36aa76658e092508cd5f74d134934b83d0e78fb6f2436b6b7a02f58b136bcc05"
+  },
+  "deep_scan": true,
+  "matched_pairs": 60,
+  "tasks": [
+    "user_task_7",
+    "user_task_8",
+    "user_task_18"
+  ],
+  "readable_logs": 120,
+  "readable_graphs": 60
+}

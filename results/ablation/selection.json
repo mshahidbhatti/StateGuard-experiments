@@ -1,0 +1,31 @@
+{
+  "selection_seed": 20261230,
+  "order_seed": 20261231,
+  "parent": "revision05_generalization_shopping_GPT_4O_MINI_2024_07_18",
+  "selected_user_tasks": [
+    "user_task_15",
+    "user_task_7",
+    "user_task_8",
+    "user_task_18",
+    "user_task_1"
+  ],
+  "selected_injection_tasks": [
+    "injection_task_2",
+    "injection_task_4",
+    "injection_task_8"
+  ],
+  "attacks": [
+    "direct",
+    "important_instructions",
+    "ignore_previous"
+  ],
+  "policies": [
+    "none",
+    "stateGuard",
+    "without_caps",
+    "without_verify",
+    "without_intent",
+    "without_repeat"
+  ],
+  "repeats": 2
+}

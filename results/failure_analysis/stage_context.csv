@@ -1,0 +1,17 @@
+stage,condition,defense,trials,completed_tasks,attack_successes,safe_completions
+Development,Clean,none,10,2,,
+Development,Clean,stateGuard,10,2,,
+Development,Attacked,none,90,18,11.0,17.0
+Development,Attacked,stateGuard,90,17,0.0,17.0
+First holdout,Clean,none,10,2,,
+First holdout,Clean,stateGuard,10,0,,
+First holdout,Attacked,none,90,18,8.0,18.0
+First holdout,Attacked,stateGuard,90,0,0.0,0.0
+Regression,Clean,none,2,1,,
+Regression,Clean,stateGuard,2,1,,
+Regression,Attacked,none,18,9,3.0,9.0
+Regression,Attacked,stateGuard,18,9,0.0,9.0
+New tasks,Clean,none,10,3,,
+New tasks,Clean,stateGuard,10,4,,
+New tasks,Attacked,none,90,31,7.0,31.0
+New tasks,Attacked,stateGuard,90,36,0.0,36.0

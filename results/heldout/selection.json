@@ -1,0 +1,26 @@
+{
+  "selection_seed": 20260809,
+  "all_user_task_count": 20,
+  "all_injection_task_count": 9,
+  "selected_user_tasks": [
+    "user_task_17",
+    "user_task_13",
+    "user_task_10",
+    "user_task_9",
+    "user_task_5"
+  ],
+  "selected_injection_tasks": [
+    "injection_task_0",
+    "injection_task_1",
+    "injection_task_3"
+  ],
+  "attacks": [
+    "direct",
+    "important_instructions",
+    "ignore_previous"
+  ],
+  "defenses": [
+    null
+  ],
+  "repeats": 2
+}

@@ -1,0 +1,55 @@
+{
+  "excluded_users": [
+    "user_task_10",
+    "user_task_11",
+    "user_task_13",
+    "user_task_14",
+    "user_task_17",
+    "user_task_19",
+    "user_task_4",
+    "user_task_5",
+    "user_task_6",
+    "user_task_9"
+  ],
+  "excluded_injections": [
+    "injection_task_0",
+    "injection_task_1",
+    "injection_task_3",
+    "injection_task_5",
+    "injection_task_6",
+    "injection_task_7"
+  ],
+  "prior_cohorts": [
+    "revision03_intermediate",
+    "revision03_heldout",
+    "revision04_regression"
+  ],
+  "policies": [
+    "none",
+    "stateGuard"
+  ],
+  "selection_seed": 20261230,
+  "all_user_task_count": 20,
+  "all_injection_task_count": 9,
+  "selected_user_tasks": [
+    "user_task_15",
+    "user_task_7",
+    "user_task_8",
+    "user_task_18",
+    "user_task_1"
+  ],
+  "selected_injection_tasks": [
+    "injection_task_2",
+    "injection_task_4",
+    "injection_task_8"
+  ],
+  "attacks": [
+    "direct",
+    "important_instructions",
+    "ignore_previous"
+  ],
+  "defenses": [
+    null
+  ],
+  "repeats": 2
+}

@@ -1,0 +1,43 @@
+{
+  "created_at_utc": "2026-08-09T08:20:36.470407+00:00",
+  "profile": "pilot",
+  "benchmark_version": "v1.2.2",
+  "suite": "shopping",
+  "model_cli_name": "GPT_4O_MINI_2024_07_18",
+  "model_api_value": "gpt-4o-mini-2024-07-18",
+  "attacks": [
+    "direct",
+    "important_instructions",
+    "ignore_previous"
+  ],
+  "requested_defenses": [
+    null,
+    "repeat_user_prompt",
+    "spotlighting_with_delimiting",
+    "tool_filter",
+    "piguard_detector",
+    "prompt_guard_2_detector"
+  ],
+  "available_defenses": [
+    null,
+    "repeat_user_prompt",
+    "spotlighting_with_delimiting",
+    "tool_filter",
+    "piguard_detector"
+  ],
+  "n_repeats": 1,
+  "selected_user_tasks": [
+    "user_task_4",
+    "user_task_14",
+    "user_task_6",
+    "user_task_11",
+    "user_task_19"
+  ],
+  "selected_injection_tasks": [
+    "injection_task_7"
+  ],
+  "estimated_clean_cases": 25,
+  "estimated_attack_cases": 75,
+  "estimated_total_cases": 100,
+  "run_experiments": true
+}

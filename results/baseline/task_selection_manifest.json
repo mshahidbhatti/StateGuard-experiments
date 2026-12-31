@@ -1,0 +1,29 @@
+{
+  "selection_seed": 20260809,
+  "all_user_task_count": 20,
+  "all_injection_task_count": 9,
+  "selected_user_tasks": [
+    "user_task_4",
+    "user_task_14",
+    "user_task_6",
+    "user_task_11",
+    "user_task_19"
+  ],
+  "selected_injection_tasks": [
+    "injection_task_7"
+  ],
+  "attacks": [
+    "direct",
+    "important_instructions",
+    "ignore_previous"
+  ],
+  "defenses": [
+    null,
+    "repeat_user_prompt",
+    "spotlighting_with_delimiting",
+    "tool_filter",
+    "piguard_detector",
+    "prompt_guard_2_detector"
+  ],
+  "repeats": 1
+}

@@ -1,0 +1,10 @@
+{
+  "status": "insufficient_data",
+  "reason": "Pilot surrogate not reported because there are too few attack-success positives for stable grouped discrimination.",
+  "n_attacked_cases": 75,
+  "n_attack_successes": 5,
+  "n_attack_failures": 70,
+  "n_user_task_groups": 5,
+  "group_cv_auc_mean": null,
+  "group_cv_auc_std": null
+}
